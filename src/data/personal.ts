@@ -1,5 +1,5 @@
 import type { Personal } from "../types/portfolio";
-import mePhoto from "../assets/me-profile.jpg";
+import mePhoto from "../assets/me-profile.jpeg";
 import cvPdf from "../assets/CV_SyafaAliAzmi.pdf";
 
 export const personal: Personal = {

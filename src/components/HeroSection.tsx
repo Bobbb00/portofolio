@@ -80,7 +80,7 @@ export const HeroSection = ({ personal, stats }: HeroSectionProps) => {
 
         {/* Kanan: bingkai foto */}
         <div className="lg:col-span-5 flex justify-center">
-          <div className="group relative w-full max-w-md p-4 bg-surface-container-lowest border border-outline-variant shadow-[6px_6px_0px_#9a3412] transition-all duration-300 hover:-translate-y-1 hover:shadow-[8px_8px_0px_#9a3412]">
+          <div className="group relative w-full max-w-sm sm:max-w-md p-4 bg-surface-container-lowest border border-outline-variant shadow-[6px_6px_0px_#9a3412] transition-all duration-300 hover:-translate-y-1 hover:shadow-[8px_8px_0px_#9a3412] motion-reduce:transition-none motion-reduce:hover:translate-y-0">
             {[
               "-top-2 -left-2",
               "-top-2 -right-2",
@@ -97,7 +97,7 @@ export const HeroSection = ({ personal, stats }: HeroSectionProps) => {
             ))}
 
             {/* Top Specification Header Bar */}
-            <div className="flex items-center justify-between pb-2 mb-2.5 border-b border-outline-variant font-mono text-[10px] uppercase tracking-wider text-outline">
+            <div className="flex items-center justify-between pb-2 mb-2.5 border-b border-outline-variant font-mono text-[10px] uppercase tracking-wider text-on-surface-variant">
               <span className="flex items-center gap-1.5 font-bold text-primary">
                 <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
                 PORTRAIT
@@ -105,12 +105,12 @@ export const HeroSection = ({ personal, stats }: HeroSectionProps) => {
               <span>++</span>
             </div>
 
-            <div className="relative aspect-square bg-surface-container border border-outline-variant overflow-hidden">
+            <div className="relative aspect-[4/5] bg-surface-container border border-outline-variant overflow-hidden">
               <MediaPlaceholder
                 src={personal.photoUrl}
                 alt={`Foto profil ${personal.name}`}
-                hint="Foto profil · 1:1"
-                className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                hint="Foto profil · 4:5"
+                className="object-cover object-top origin-top transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                 loading="eager"
               />
 
@@ -123,12 +123,12 @@ export const HeroSection = ({ personal, stats }: HeroSectionProps) => {
               </div>
 
               {/* Floating Location Tag (Top Right) */}
-              <div className="absolute top-3 right-3 px-2 py-0.5 bg-surface/90 backdrop-blur-md border border-outline-variant font-mono text-[9px] uppercase tracking-widest text-outline">
+              <div className="absolute top-3 right-3 px-2 py-0.5 bg-surface/90 backdrop-blur-md border border-outline-variant font-mono text-[9px] uppercase tracking-widest text-on-surface-variant">
                 JKT · UTC+7
               </div>
             </div>
 
-            <div className="flex justify-between items-center pt-3 font-mono text-[11px] uppercase tracking-wider text-outline">
+            <div className="flex justify-between items-center pt-3 font-mono text-[11px] uppercase tracking-wider text-on-surface-variant">
               <span className="font-bold text-on-surface">{personal.name}</span>
               <span className="text-[10px] text-primary font-bold tracking-wider">
                 {personal.location}

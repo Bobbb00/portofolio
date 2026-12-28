@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { ImageIcon } from "lucide-react";
 import { cn } from "../../lib/utils.ts";
 
@@ -16,13 +17,16 @@ export function MediaPlaceholder({
   className,
   loading = "lazy",
 }: MediaPlaceholderProps) {
-  if (src) {
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+
+  if (src && failedSrc !== src) {
     return (
       <img
         src={src}
         alt={alt}
         loading={loading}
         decoding="async"
+        onError={() => setFailedSrc(src)}
         className={cn("w-full h-full object-cover", className)}
       />
     );
