@@ -52,4 +52,43 @@ export const projects: ProjectItem[] = [
     screenshot: manggoImg,
     githubUrl: "https://github.com/Bobbb00/manggo-agent",
   },
+  {
+    id: "order-inventory-api",
+    title: "Order & Inventory API",
+    subtitle: "Order & Inventory RESTful API Engine",
+    highlight:
+      "Clean modular architecture with atomic Prisma transactions, JWT RBAC, Zod validation, and Vitest + Supertest CI.",
+    techStack: [
+      "TypeScript",
+      "Express.js",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Docker",
+      "Zod",
+      "Vitest",
+    ],
+    note: "Personal Backend Engineering Project · OpenAPI / Swagger Docs",
+    screenshot: undefined,
+    githubUrl: "https://github.com/Bobbb00/order-inventory-api-engine",
+  },
+  {
+    id: "cbt-anti-cheating",
+    title: "School CBT & Anti-Cheating",
+    subtitle: "Real-Time Proctoring & Assessment Monorepo",
+    highlight:
+      "Zero-leakage exam engine with Socket.io live proctoring, single-session enforcement, server-side timer, and Excel import/export.",
+    techStack: [
+      "TypeScript",
+      "React 19",
+      "Express.js",
+      "Socket.io",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Tailwind CSS",
+    ],
+    note: "Full-Stack Monorepo (shared / server / client)",
+    // TODO: Ganti dengan import gambar dari ../assets/ saat screenshot sudah tersedia
+    screenshot: undefined,
+    githubUrl: "https://github.com/Bobbb00/cbt-anti-cheating",
+  },
 ];

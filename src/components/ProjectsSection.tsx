@@ -17,7 +17,7 @@ export const ProjectsSection = ({ projects }: ProjectsSectionProps) => {
         <SectionHeading
           eyebrow="Featured Projects"
           title="Best Projects I've Made"
-          description="Four projects across web, backend, and AI, each with its own stack and trade-offs."
+          description="Six projects across web, backend, and AI, each with its own stack and trade-offs."
         />
       </RevealOnScroll>
 
