@@ -15,7 +15,7 @@ import { stats } from "./data/stats";
 
 function App() {
   return (
-    <div className="min-h-screen bg-surface bg-grid-subtle text-on-surface">
+    <div className="min-h-screen bg-surface bg-grid-subtle text-on-surface overflow-x-clip">
       <Navbar personal={personal} />
       <main>
         <HeroSection personal={personal} stats={stats} />

@@ -32,7 +32,7 @@ export const HeroSection = ({ personal, stats }: HeroSectionProps) => {
             </span>
           </div>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05] text-on-surface">
+          <h1 className="font-display text-[clamp(1.75rem,7.2vw,2.5rem)] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] sm:leading-[1.08] text-on-surface">
             {personal.headline}
           </h1>
 
