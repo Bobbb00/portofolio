@@ -79,7 +79,7 @@ export const ContactSection = ({
             {/* Email card */}
             <div className="bg-surface-container-lowest border border-outline-variant p-5 flex flex-col gap-3 shadow-[3px_3px_0px_#9a3412] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[5px_5px_0px_#9a3412]">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-[10px] uppercase text-outline tracking-wider">
+                <span className="font-mono text-[10px] uppercase text-on-surface-variant tracking-wider">
                   PRIMARY CONTACT
                 </span>
                 <span className="font-mono text-[10px] text-primary font-bold uppercase tracking-wider flex items-center gap-1.5">
@@ -99,7 +99,7 @@ export const ContactSection = ({
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-on-primary font-mono text-xs uppercase tracking-wider font-bold hover:bg-primary-container active:scale-[0.98] transition-all cursor-pointer shadow-brutal-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-on-primary font-mono text-xs uppercase tracking-wider font-bold hover:bg-primary-container active:scale-[0.98] transition-all cursor-pointer shadow-brutal-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
                 >
                   {copied ? (
                     <Check className="w-3.5 h-3.5 text-secondary-container" />
@@ -110,7 +110,7 @@ export const ContactSection = ({
                 </button>
                 <a
                   href={`mailto:${personal.email}`}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 bg-surface-container border border-outline-variant text-on-surface font-mono text-xs uppercase tracking-wider hover:bg-outline-variant hover:text-on-surface active:scale-[0.98] transition-all"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 bg-surface-container border border-outline-variant text-on-surface font-mono text-xs uppercase tracking-wider hover:bg-outline-variant hover:text-on-surface active:scale-[0.98] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   Send Direct
@@ -132,13 +132,13 @@ export const ContactSection = ({
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group bg-surface-container-lowest border border-outline-variant p-5 flex flex-col justify-between transition-all duration-300 hover:border-on-surface hover:shadow-[3px_3px_0px_#1e1b19] hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5"
+                  className="group bg-surface-container-lowest border border-outline-variant p-5 flex flex-col justify-between transition-all duration-300 hover:border-on-surface hover:shadow-[3px_3px_0px_#1e1b19] hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
                 >
                   <div className="flex items-center justify-between mb-3">
-                    <span className="font-mono text-[10px] uppercase text-outline tracking-wider">
+                    <span className="font-mono text-[10px] uppercase text-on-surface-variant tracking-wider">
                       {social.id === "github" ? "SOURCE CODE" : "PROFESSIONAL"}
                     </span>
-                    <span className="font-mono text-sm text-outline group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all">
+                    <span className="font-mono text-sm text-on-surface-variant group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all">
                       ↗
                     </span>
                   </div>

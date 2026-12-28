@@ -20,7 +20,7 @@ export const CertificationCard = ({
         <span className="px-2 py-0.5 bg-secondary-fixed text-on-secondary-fixed font-mono text-[11px] uppercase font-bold tracking-wider">
           Professional Certification
         </span>
-        <span className="font-mono text-[11px] text-outline">
+        <span className="font-mono text-[11px] text-on-surface-variant">
           {certification.cohort}
         </span>
       </div>
@@ -32,7 +32,7 @@ export const CertificationCard = ({
       <p className="text-secondary font-semibold mt-1">
         {certification.organizer}
       </p>
-      <p className="text-[11px] uppercase tracking-wider text-outline mt-0.5">
+      <p className="text-[11px] uppercase tracking-wider text-on-surface-variant mt-0.5">
         {certification.track}
       </p>
 
@@ -66,7 +66,7 @@ export const CertificationCard = ({
           {certification.skills.map((tag) => (
             <span
               key={tag}
-              className="font-mono text-xs px-2 py-0.5 bg-surface-container border border-outline-variant text-on-surface hover:border-secondary transition-colors"
+              className="font-mono text-xs px-2 py-0.5 bg-surface-container border border-outline-variant text-on-surface"
             >
               {tag}
             </span>

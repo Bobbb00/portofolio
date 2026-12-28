@@ -53,7 +53,7 @@ export const SkillsSection = ({
                   {group.skills.map((skill) => (
                     <li
                       key={skill}
-                      className="font-mono text-sm px-2.5 py-1 bg-surface-container-low border border-outline-variant text-on-surface transition-all duration-200 hover:border-primary hover:text-primary hover:bg-surface-container hover:-translate-y-0.5 cursor-default"
+                      className="font-mono text-sm px-2.5 py-1 bg-surface-container-low border border-outline-variant text-on-surface"
                     >
                       {skill}
                     </li>
@@ -62,7 +62,7 @@ export const SkillsSection = ({
 
                 {/* Footer kartu */}
                 <div className="mt-auto pt-4">
-                  <div className="flex items-center justify-between pt-3 border-t border-outline-variant font-mono text-[11px] uppercase tracking-wider text-outline">
+                  <div className="flex items-center justify-between pt-3 border-t border-outline-variant font-mono text-[11px] uppercase tracking-wider text-on-surface-variant">
                     <span>{group.skills.length} items</span>
                     <span className="w-1.5 h-1.5 bg-primary group-hover:scale-125 transition-transform" />
                   </div>

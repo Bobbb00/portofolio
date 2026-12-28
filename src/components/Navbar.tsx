@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({ personal }) => {
             <a
               key={link.label}
               href={link.href}
-              className="text-xs uppercase tracking-widest font-body font-semibold text-on-surface-variant hover:text-primary transition-colors py-1"
+              className="text-xs uppercase tracking-widest font-body font-semibold text-on-surface-variant hover:text-primary transition-colors py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
             >
               {link.label}
             </a>
@@ -69,9 +69,12 @@ export const Navbar: React.FC<NavbarProps> = ({ personal }) => {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden p-2 text-on-surface border border-outline-variant bg-surface-container"
+            className="lg:hidden p-2 text-on-surface border border-outline-variant bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
             aria-label="Toggle navigation menu"
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-nav-drawer"
           >
             {isMobileMenuOpen ? (
               <X className="w-5 h-5" />
@@ -84,7 +87,10 @@ export const Navbar: React.FC<NavbarProps> = ({ personal }) => {
 
       {/* Mobile Drawer Navigation */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden bg-surface-container-low border-b border-outline-variant px-6 py-4 flex flex-col gap-3">
+        <div
+          id="mobile-nav-drawer"
+          className="lg:hidden bg-surface-container-low border-b border-outline-variant px-6 py-4 flex flex-col gap-3"
+        >
           {navLinks.map((link) => (
             <a
               key={link.label}

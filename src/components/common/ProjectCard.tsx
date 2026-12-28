@@ -40,7 +40,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
       <h3 className="font-headline text-xl font-bold text-primary transition-colors group-hover:text-primary-container">
         {project.title}
       </h3>
-      <p className="font-mono text-[11px] uppercase tracking-wider text-outline mt-1">
+      <p className="font-mono text-[11px] uppercase tracking-wider text-on-surface-variant mt-1">
         {project.subtitle}
       </p>
 
@@ -58,9 +58,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
       <ul className="flex flex-wrap gap-1.5 mt-4">
         {project.techStack.map((tech) => (
           <li key={tech}>
-            <Badge className="transition-all duration-200 hover:border-primary hover:text-primary cursor-default">
-              {tech}
-            </Badge>
+            <Badge>{tech}</Badge>
           </li>
         ))}
       </ul>

@@ -25,7 +25,7 @@ function App() {
         <SkillsSection skillGroups={skillGroups} />
         <SectionDivider label="---- Academic & Certification Track ----" />
         <EducationSection education={education} certification={certification} />
-        <SectionDivider label="---- N etwork & Dispatch ----" />
+        <SectionDivider label="---- Network & Dispatch ----" />
         <ContactSection personal={personal} socials={socials} />
       </main>
       <Footer personal={personal} socials={socials} />

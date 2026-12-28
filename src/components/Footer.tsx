@@ -77,9 +77,9 @@ export const Footer = ({
           </div>
         </div>
 
-        {/* Copyright */}
+          {/* Copyright */}
         <div className="pt-4 border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p className="text-[11px] uppercase text-outline font-mono">
+          <p className="text-[11px] uppercase text-on-surface-variant font-mono">
             © 2026 {personal.name}. All rights reserved.
           </p>
           <p className="text-[11px] uppercase text-on-surface-variant font-mono">

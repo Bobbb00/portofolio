@@ -18,7 +18,7 @@ export const EducationCard = ({ education }: EducationCardProps) => {
         <span className="px-2 py-0.5 bg-primary-fixed text-on-primary-fixed font-mono text-[11px] uppercase font-bold tracking-wider">
           Undergraduate Degree
         </span>
-        <span className="font-mono text-[11px] text-outline">
+        <span className="font-mono text-[11px] text-on-surface-variant">
           {education.period}
         </span>
       </div>
@@ -29,7 +29,7 @@ export const EducationCard = ({ education }: EducationCardProps) => {
       </h3>
       <p className="text-primary font-semibold mt-1">{education.degree}</p>
       {education.faculty && (
-        <p className="text-[11px] uppercase tracking-wider text-outline mt-0.5">
+        <p className="text-[11px] uppercase tracking-wider text-on-surface-variant mt-0.5">
           {education.faculty}
         </p>
       )}
@@ -37,7 +37,7 @@ export const EducationCard = ({ education }: EducationCardProps) => {
       {/* GPA Highlight */}
       <div className="my-5 p-4 bg-surface-container-low border border-outline-variant flex items-center justify-between transition-colors group-hover:border-primary/40">
         <div>
-          <span className="text-[11px] uppercase tracking-widest text-outline">
+          <span className="text-[11px] uppercase tracking-widest text-on-surface-variant">
             Cumulative GPA
           </span>
           <div className="font-headline text-5xl font-extrabold text-primary leading-none mt-1">
@@ -68,7 +68,7 @@ export const EducationCard = ({ education }: EducationCardProps) => {
           {education.courses.map((course) => (
             <span
               key={course}
-              className="font-mono text-xs px-2 py-0.5 bg-surface-container border border-outline-variant text-on-surface hover:border-primary/50 transition-colors"
+              className="font-mono text-xs px-2 py-0.5 bg-surface-container border border-outline-variant text-on-surface"
             >
               {course}
             </span>
