@@ -3,6 +3,7 @@ import splitbillImg from "../assets/splitbill-image.png";
 import dssImg from "../assets/dss-image.png";
 import ecowiseImg from "../assets/ecowise-image.png";
 import manggoImg from "../assets/manggo_agent-image.png";
+import orderImg from "../assets/order-api.png";
 
 export const projects: ProjectItem[] = [
   {
@@ -68,7 +69,7 @@ export const projects: ProjectItem[] = [
       "Vitest",
     ],
     note: "Personal Backend Engineering Project · OpenAPI / Swagger Docs",
-    screenshot: undefined,
+    screenshot: orderImg,
     githubUrl: "https://github.com/Bobbb00/order-inventory-api-engine",
   },
   {
@@ -87,7 +88,6 @@ export const projects: ProjectItem[] = [
       "Tailwind CSS",
     ],
     note: "Full-Stack Monorepo (shared / server / client)",
-    // TODO: Ganti dengan import gambar dari ../assets/ saat screenshot sudah tersedia
     screenshot: undefined,
     githubUrl: "https://github.com/Bobbb00/cbt-anti-cheating",
   },
